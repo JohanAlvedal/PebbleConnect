@@ -1,0 +1,35 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Select your Pebble candidate",
+        "description": "Enter a recently observed Bluetooth address for your own watch. A BLE address is not proof of identity and may rotate.",
+        "data": {"address": "Bluetooth address (AA:BB:CC:DD:EE:FF)"}
+      },
+      "confirm": {
+        "title": "Confirm Pebble candidate",
+        "description": "Confirm that {address} belongs to your own watch. The advertised name alone is not proof of identity."
+      }
+    },
+    "error": {
+      "invalid_address": "Enter a valid Bluetooth address.",
+      "not_seen": "The address has not been observed recently. Check Bluetooth coverage and try again."
+    },
+    "abort": {
+      "already_configured": "This Bluetooth address is already configured.",
+      "not_candidate": "This device is not a Pebble name candidate.",
+      "invalid_address": "The Bluetooth address is invalid.",
+      "already_in_progress": "Configuration is already in progress."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "rssi": {"name": "Bluetooth signal strength"},
+      "last_seen": {"name": "Last seen"},
+      "source": {"name": "Bluetooth scanner"}
+    },
+    "binary_sensor": {
+      "recently_advertising": {"name": "Recently advertising"}
+    }
+  }
+}
